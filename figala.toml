@@ -1,0 +1,10 @@
+# React Router (framework mode) on Figala: server rendering with react-router-serve. Every push deploys.
+"$schema" = "https://figala.dev/schema/figala.json"
+
+[services.web]
+primary = true
+start = "npm run start"
+health = "/health"
+
+[services.web.env]
+HOST = "0.0.0.0"
